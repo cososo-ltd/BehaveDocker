@@ -4,7 +4,7 @@ LABEL Description="Image for BDD testing with Python Behave"
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    git openssh-client python3 python3-pip \
+    git libssl3t64 openssh-client python3 python3-pip \
     && rm -rf /var/lib/apt/lists/*
 
 RUN pip install --no-cache-dir --break-system-packages behave
